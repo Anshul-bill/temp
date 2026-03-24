@@ -1,0 +1,59 @@
+{
+  "dqn_vs_fixed_tilt": {
+    "wilcoxon": {
+      "statistic": 465.0,
+      "p_value": 9.313225746154785e-10,
+      "significant": true,
+      "n_pairs": 30,
+      "mean_difference": 173.80333333333334,
+      "median_difference": 170.42499999999998
+    },
+    "confidence_interval": {
+      "mean": 173.8033,
+      "lower": 140.3254,
+      "upper": 207.2813,
+      "std": 89.6557,
+      "n": 30
+    },
+    "cohens_d": 1.9386,
+    "mean_improvement_pct": 49.68
+  },
+  "dqn_vs_deterministic": {
+    "wilcoxon": {
+      "statistic": 378.0,
+      "p_value": 2.803058263748007e-06,
+      "significant": true,
+      "n_pairs": 30,
+      "mean_difference": 112.066,
+      "median_difference": 98.12999999999998
+    },
+    "confidence_interval": {
+      "mean": 112.066,
+      "lower": 78.3603,
+      "upper": 145.7717,
+      "std": 90.2655,
+      "n": 30
+    },
+    "cohens_d": 1.2415,
+    "mean_improvement_pct": 27.23
+  },
+  "dqn_vs_tabular_ql": {
+    "wilcoxon": {
+      "statistic": 431.0,
+      "p_value": 3.458932042121887e-06,
+      "significant": true,
+      "n_pairs": 30,
+      "mean_difference": 74.85099999999998,
+      "median_difference": 25.34499999999997
+    },
+    "confidence_interval": {
+      "mean": 74.851,
+      "lower": 35.3998,
+      "upper": 114.3022,
+      "std": 105.6522,
+      "n": 30
+    },
+    "cohens_d": 0.7085,
+    "mean_improvement_pct": 16.68
+  }
+}

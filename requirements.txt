@@ -1,0 +1,29 @@
+# Helios-X v2 Dependencies
+
+# Core ML
+torch>=2.0.0
+numpy>=1.24.0
+
+# Data handling
+pandas>=2.0.0
+pyarrow>=14.0.0
+pyyaml>=6.0.0
+
+# RL environment
+gymnasium>=0.29.0
+
+# Solar physics
+pysolar>=0.11
+pvlib>=0.10.0
+
+# Data download
+requests>=2.31.0
+
+# Evaluation & visualization
+matplotlib>=3.7.0
+scipy>=1.11.0
+seaborn>=0.13.0
+
+# Testing
+pytest>=7.4.0
+pytest-cov>=4.1.0

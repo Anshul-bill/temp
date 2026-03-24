@@ -1,0 +1,127 @@
+actions:
+  action_table:
+  - az_bias: 0
+    mode: track
+    tilt_bias: -15
+  - az_bias: 0
+    mode: track
+    tilt_bias: -10
+  - az_bias: 0
+    mode: track
+    tilt_bias: -5
+  - az_bias: 0
+    mode: track
+    tilt_bias: 0
+  - az_bias: 0
+    mode: track
+    tilt_bias: 5
+  - az_bias: 0
+    mode: track
+    tilt_bias: 10
+  - az_bias: 0
+    mode: track
+    tilt_bias: 15
+  - az_bias: -15
+    mode: track
+    tilt_bias: 0
+  - az_bias: 15
+    mode: track
+    tilt_bias: 0
+  - az_bias: 10
+    mode: track
+    tilt_bias: 10
+  - az_bias: -10
+    mode: track
+    tilt_bias: 10
+  - az_bias: 0
+    mode: stow
+    tilt_bias: 0
+  - az_bias: 0
+    mode: diffuse
+    tilt_bias: 0
+  dim: 13
+budget:
+  checkpoint_every: 100
+  episodes_per_city: 6000
+  eval_every: 200
+  total_episodes: 6000
+  train_cities:
+  - delhi
+data:
+  gap_fill_max_hours: 3
+  nasa_power_params:
+  - ALLSKY_SFC_SW_DNI
+  - ALLSKY_SFC_SW_DWN
+  - ALLSKY_SFC_SW_DIFF
+  - CLRSKY_SFC_SW_DNI
+  - T2M
+  - RH2M
+  - WS2M
+  - CLOUD_AMT
+  osm_search_radius_m: 200
+  years:
+  - 2020
+  - 2021
+  - 2022
+  - 2023
+  - 2024
+environment:
+  panel_area_m2: 1.0
+  panel_efficiency: 0.2
+  timestep_hours: 0.5
+evaluation:
+  baselines:
+  - fixed_tilt
+  - deterministic
+  - tabular_ql
+  eval_dates_per_city: 5
+  significance_level: 0.05
+  statistical_test: wilcoxon_signed_rank
+experiment:
+  device: cpu
+  name: ablation_single_city
+  seed: 42
+exploration:
+  epsilon_decay_steps: 20000
+  epsilon_end: 0.01
+  epsilon_start: 1.0
+network:
+  activation: relu
+  hidden_layers:
+  - 128
+  - 128
+  - 64
+paths:
+  checkpoints_dir: E:\programming\KIRTAN\helios_x_v2\checkpoints
+  config_dir: E:\programming\KIRTAN\helios_x_v2\config
+  data_dir: E:\programming\KIRTAN\helios_x_v2\data
+  processed_dir: E:\programming\KIRTAN\helios_x_v2\data\processed
+  project_root: E:\programming\KIRTAN\helios_x_v2
+  raw_dir: E:\programming\KIRTAN\helios_x_v2\data\raw
+  results_dir: E:\programming\KIRTAN\helios_x_v2\results
+  validation_dir: E:\programming\KIRTAN\helios_x_v2\data\validation
+reward:
+  diffuse_correct_bonus: 3.0
+  diffuse_incorrect_penalty: -10.0
+  partial_improvement_bonus: 5.0
+  shadow_escape_bonus: 10.0
+  stow_correct_bonus: 5.0
+  stow_incorrect_penalty: -20.0
+  unnecessary_bias_penalty: -3.0
+state:
+  dim: 14
+training:
+  algorithm: Double DQN
+  batch_size: 64
+  gamma: 0.95
+  learning_rate: 0.0003
+  loss: smooth_l1
+  max_grad_norm: 1.0
+  min_replay_size: 1000
+  optimizer: Adam
+  replay_buffer_size: 50000
+  tau: 0.005
+warmstart:
+  enabled: true
+  pretrain_epochs: 80
+  pretrain_lr: 0.001

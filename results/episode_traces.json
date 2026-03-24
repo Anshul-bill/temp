@@ -1,0 +1,1549 @@
+{
+  "traces": [
+    {
+      "city": "delhi",
+      "date": "2020-01-01 00:00:00",
+      "trace": [
+        {
+          "step": 0,
+          "action": 3,
+          "physical_energy": 16.69,
+          "shaping_bonus": 0.0,
+          "reward": 16.69,
+          "shadow_before": 1.0,
+          "shadow_after": 1.0,
+          "mode": "track",
+          "measured_dni": 266.4
+        },
+        {
+          "step": 1,
+          "action": 3,
+          "physical_energy": 18.56,
+          "shaping_bonus": 0.0,
+          "reward": 18.56,
+          "shadow_before": 1.0,
+          "shadow_after": 1.0,
+          "mode": "track",
+          "measured_dni": 266.4
+        },
+        {
+          "step": 2,
+          "action": 3,
+          "physical_energy": 27.77,
+          "shaping_bonus": 0.0,
+          "reward": 27.77,
+          "shadow_before": 1.0,
+          "shadow_after": 1.0,
+          "mode": "track",
+          "measured_dni": 395.1
+        },
+        {
+          "step": 3,
+          "action": 3,
+          "physical_energy": 27.88,
+          "shaping_bonus": 0.0,
+          "reward": 27.88,
+          "shadow_before": 1.0,
+          "shadow_after": 1.0,
+          "mode": "track",
+          "measured_dni": 395.1
+        },
+        {
+          "step": 4,
+          "action": 3,
+          "physical_energy": 29.25,
+          "shaping_bonus": 0.0,
+          "reward": 29.25,
+          "shadow_before": 1.0,
+          "shadow_after": 1.0,
+          "mode": "track",
+          "measured_dni": 417.0
+        },
+        {
+          "step": 5,
+          "action": 3,
+          "physical_energy": 29.13,
+          "shaping_bonus": 0.0,
+          "reward": 29.13,
+          "shadow_before": 1.0,
+          "shadow_after": 1.0,
+          "mode": "track",
+          "measured_dni": 417.0
+        },
+        {
+          "step": 6,
+          "action": 3,
+          "physical_energy": 15.82,
+          "shaping_bonus": 0.0,
+          "reward": 15.82,
+          "shadow_before": 1.0,
+          "shadow_after": 1.0,
+          "mode": "track",
+          "measured_dni": 221.1
+        },
+        {
+          "step": 7,
+          "action": 3,
+          "physical_energy": 15.77,
+          "shaping_bonus": 0.0,
+          "reward": 15.77,
+          "shadow_before": 1.0,
+          "shadow_after": 1.0,
+          "mode": "track",
+          "measured_dni": 221.1
+        },
+        {
+          "step": 8,
+          "action": 3,
+          "physical_energy": 15.5,
+          "shaping_bonus": 0.0,
+          "reward": 15.5,
+          "shadow_before": 1.0,
+          "shadow_after": 1.0,
+          "mode": "track",
+          "measured_dni": 214.4
+        },
+        {
+          "step": 9,
+          "action": 3,
+          "physical_energy": 15.48,
+          "shaping_bonus": 0.0,
+          "reward": 15.48,
+          "shadow_before": 1.0,
+          "shadow_after": 1.0,
+          "mode": "track",
+          "measured_dni": 214.4
+        },
+        {
+          "step": 10,
+          "action": 3,
+          "physical_energy": 15.52,
+          "shaping_bonus": 0.0,
+          "reward": 15.52,
+          "shadow_before": 1.0,
+          "shadow_after": 1.0,
+          "mode": "track",
+          "measured_dni": 214.4
+        },
+        {
+          "step": 11,
+          "action": 3,
+          "physical_energy": 15.53,
+          "shaping_bonus": 0.0,
+          "reward": 15.53,
+          "shadow_before": 1.0,
+          "shadow_after": 1.0,
+          "mode": "track",
+          "measured_dni": 214.4
+        },
+        {
+          "step": 12,
+          "action": 3,
+          "physical_energy": 15.64,
+          "shaping_bonus": 0.0,
+          "reward": 15.64,
+          "shadow_before": 1.0,
+          "shadow_after": 1.0,
+          "mode": "track",
+          "measured_dni": 214.4
+        },
+        {
+          "step": 13,
+          "action": 3,
+          "physical_energy": 15.68,
+          "shaping_bonus": 0.0,
+          "reward": 15.68,
+          "shadow_before": 1.0,
+          "shadow_after": 1.0,
+          "mode": "track",
+          "measured_dni": 214.4
+        },
+        {
+          "step": 14,
+          "action": 3,
+          "physical_energy": 15.75,
+          "shaping_bonus": 0.0,
+          "reward": 15.75,
+          "shadow_before": 1.0,
+          "shadow_after": 1.0,
+          "mode": "track",
+          "measured_dni": 214.4
+        },
+        {
+          "step": 15,
+          "action": 3,
+          "physical_energy": 15.81,
+          "shaping_bonus": 0.0,
+          "reward": 15.81,
+          "shadow_before": 1.0,
+          "shadow_after": 1.0,
+          "mode": "track",
+          "measured_dni": 214.4
+        },
+        {
+          "step": 16,
+          "action": 3,
+          "physical_energy": 15.89,
+          "shaping_bonus": 0.0,
+          "reward": 15.89,
+          "shadow_before": 1.0,
+          "shadow_after": 1.0,
+          "mode": "track",
+          "measured_dni": 214.4
+        },
+        {
+          "step": 17,
+          "action": 3,
+          "physical_energy": 15.91,
+          "shaping_bonus": 0.0,
+          "reward": 15.91,
+          "shadow_before": 1.0,
+          "shadow_after": 1.0,
+          "mode": "track",
+          "measured_dni": 214.4
+        },
+        {
+          "step": 18,
+          "action": 3,
+          "physical_energy": 15.84,
+          "shaping_bonus": 0.0,
+          "reward": 15.84,
+          "shadow_before": 1.0,
+          "shadow_after": 1.0,
+          "mode": "track",
+          "measured_dni": 214.4
+        },
+        {
+          "step": 19,
+          "action": 3,
+          "physical_energy": 14.84,
+          "shaping_bonus": 0.0,
+          "reward": 14.84,
+          "shadow_before": 1.0,
+          "shadow_after": 1.0,
+          "mode": "track",
+          "measured_dni": 214.4
+        }
+      ]
+    },
+    {
+      "city": "new_york",
+      "date": "2020-02-03 00:00:00",
+      "trace": [
+        {
+          "step": 0,
+          "action": 3,
+          "physical_energy": 69.4,
+          "shaping_bonus": 0.0,
+          "reward": 69.4,
+          "shadow_before": 1.0,
+          "shadow_after": 1.0,
+          "mode": "track",
+          "measured_dni": 813.4
+        },
+        {
+          "step": 1,
+          "action": 10,
+          "physical_energy": 0.0,
+          "shaping_bonus": 0.0,
+          "reward": 0.0,
+          "shadow_before": 0.052,
+          "shadow_after": 0.0,
+          "mode": "track",
+          "measured_dni": 813.4
+        },
+        {
+          "step": 2,
+          "action": 10,
+          "physical_energy": 76.87,
+          "shaping_bonus": 10.0,
+          "reward": 86.87,
+          "shadow_before": 0.052,
+          "shadow_after": 1.0,
+          "mode": "track",
+          "measured_dni": 813.4
+        },
+        {
+          "step": 3,
+          "action": 10,
+          "physical_energy": 4.02,
+          "shaping_bonus": 0.0,
+          "reward": 4.02,
+          "shadow_before": 0.052,
+          "shadow_after": 0.052,
+          "mode": "track",
+          "measured_dni": 813.4
+        },
+        {
+          "step": 4,
+          "action": 10,
+          "physical_energy": 4.04,
+          "shaping_bonus": 0.0,
+          "reward": 4.04,
+          "shadow_before": 0.052,
+          "shadow_after": 0.052,
+          "mode": "track",
+          "measured_dni": 813.4
+        },
+        {
+          "step": 5,
+          "action": 10,
+          "physical_energy": 4.03,
+          "shaping_bonus": 0.0,
+          "reward": 4.03,
+          "shadow_before": 0.052,
+          "shadow_after": 0.052,
+          "mode": "track",
+          "measured_dni": 813.4
+        },
+        {
+          "step": 6,
+          "action": 10,
+          "physical_energy": 4.02,
+          "shaping_bonus": 0.0,
+          "reward": 4.02,
+          "shadow_before": 0.052,
+          "shadow_after": 0.052,
+          "mode": "track",
+          "measured_dni": 813.4
+        },
+        {
+          "step": 7,
+          "action": 10,
+          "physical_energy": 4.01,
+          "shaping_bonus": 0.0,
+          "reward": 4.01,
+          "shadow_before": 0.0119,
+          "shadow_after": 0.052,
+          "mode": "track",
+          "measured_dni": 813.4
+        },
+        {
+          "step": 8,
+          "action": 0,
+          "physical_energy": 0.9,
+          "shaping_bonus": 0.0,
+          "reward": 0.9,
+          "shadow_before": 0.0119,
+          "shadow_after": 0.0119,
+          "mode": "track",
+          "measured_dni": 813.4
+        },
+        {
+          "step": 9,
+          "action": 0,
+          "physical_energy": 0.9,
+          "shaping_bonus": 0.0,
+          "reward": 0.9,
+          "shadow_before": 0.0119,
+          "shadow_after": 0.0119,
+          "mode": "track",
+          "measured_dni": 813.4
+        },
+        {
+          "step": 10,
+          "action": 0,
+          "physical_energy": 3.92,
+          "shaping_bonus": 0.0,
+          "reward": 3.92,
+          "shadow_before": 0.052,
+          "shadow_after": 0.052,
+          "mode": "track",
+          "measured_dni": 813.4
+        },
+        {
+          "step": 11,
+          "action": 0,
+          "physical_energy": 3.92,
+          "shaping_bonus": 0.0,
+          "reward": 3.92,
+          "shadow_before": 0.052,
+          "shadow_after": 0.052,
+          "mode": "track",
+          "measured_dni": 813.4
+        },
+        {
+          "step": 12,
+          "action": 0,
+          "physical_energy": 3.74,
+          "shaping_bonus": 0.0,
+          "reward": 3.74,
+          "shadow_before": 0.052,
+          "shadow_after": 0.052,
+          "mode": "track",
+          "measured_dni": 775.3
+        },
+        {
+          "step": 13,
+          "action": 0,
+          "physical_energy": 1.01,
+          "shaping_bonus": 0.0,
+          "reward": 1.01,
+          "shadow_before": 0.0139,
+          "shadow_after": 0.0139,
+          "mode": "track",
+          "measured_dni": 775.3
+        },
+        {
+          "step": 14,
+          "action": 0,
+          "physical_energy": 0.86,
+          "shaping_bonus": 0.0,
+          "reward": 0.86,
+          "shadow_before": 0.0139,
+          "shadow_after": 0.0139,
+          "mode": "track",
+          "measured_dni": 651.6
+        },
+        {
+          "step": 15,
+          "action": 0,
+          "physical_energy": 0.86,
+          "shaping_bonus": 0.0,
+          "reward": 0.86,
+          "shadow_before": 0.0139,
+          "shadow_after": 0.0139,
+          "mode": "track",
+          "measured_dni": 651.6
+        },
+        {
+          "step": 16,
+          "action": 8,
+          "physical_energy": 1.96,
+          "shaping_bonus": 0.0,
+          "reward": 1.96,
+          "shadow_before": 0.052,
+          "shadow_after": 0.052,
+          "mode": "track",
+          "measured_dni": 389.1
+        },
+        {
+          "step": 17,
+          "action": 8,
+          "physical_energy": 0.8,
+          "shaping_bonus": 0.0,
+          "reward": 0.8,
+          "shadow_before": 0.052,
+          "shadow_after": 0.0213,
+          "mode": "track",
+          "measured_dni": 389.1
+        },
+        {
+          "step": 18,
+          "action": 8,
+          "physical_energy": 0.0,
+          "shaping_bonus": 0.0,
+          "reward": 0.0,
+          "shadow_before": 0.052,
+          "shadow_after": 0.0213,
+          "mode": "track",
+          "measured_dni": 0
+        },
+        {
+          "step": 19,
+          "action": 8,
+          "physical_energy": 0.0,
+          "shaping_bonus": 0.0,
+          "reward": 0.0,
+          "shadow_before": 0.052,
+          "shadow_after": 0.0213,
+          "mode": "track",
+          "measured_dni": 0
+        }
+      ]
+    },
+    {
+      "city": "london",
+      "date": "2020-02-17 00:00:00",
+      "trace": [
+        {
+          "step": 0,
+          "action": 8,
+          "physical_energy": 0.12,
+          "shaping_bonus": 0.0,
+          "reward": 0.12,
+          "shadow_before": 0.3819,
+          "shadow_after": 0.0073,
+          "mode": "track",
+          "measured_dni": 189.5
+        },
+        {
+          "step": 1,
+          "action": 0,
+          "physical_energy": 17.38,
+          "shaping_bonus": 10.0,
+          "reward": 27.38,
+          "shadow_before": 0.1158,
+          "shadow_after": 1.0,
+          "mode": "track",
+          "measured_dni": 189.5
+        },
+        {
+          "step": 2,
+          "action": 0,
+          "physical_energy": 29.29,
+          "shaping_bonus": 10.0,
+          "reward": 39.29,
+          "shadow_before": 0.168,
+          "shadow_after": 1.0,
+          "mode": "track",
+          "measured_dni": 308.3
+        },
+        {
+          "step": 3,
+          "action": 0,
+          "physical_energy": 29.67,
+          "shaping_bonus": 10.0,
+          "reward": 39.67,
+          "shadow_before": 0.2881,
+          "shadow_after": 1.0,
+          "mode": "track",
+          "measured_dni": 308.3
+        },
+        {
+          "step": 4,
+          "action": 3,
+          "physical_energy": 37.79,
+          "shaping_bonus": 0.0,
+          "reward": 37.79,
+          "shadow_before": 1.0,
+          "shadow_after": 1.0,
+          "mode": "track",
+          "measured_dni": 383.2
+        },
+        {
+          "step": 5,
+          "action": 3,
+          "physical_energy": 37.78,
+          "shaping_bonus": 0.0,
+          "reward": 37.78,
+          "shadow_before": 1.0,
+          "shadow_after": 1.0,
+          "mode": "track",
+          "measured_dni": 383.2
+        },
+        {
+          "step": 6,
+          "action": 3,
+          "physical_energy": 40.5,
+          "shaping_bonus": 0.0,
+          "reward": 40.5,
+          "shadow_before": 1.0,
+          "shadow_after": 1.0,
+          "mode": "track",
+          "measured_dni": 413.2
+        },
+        {
+          "step": 7,
+          "action": 3,
+          "physical_energy": 40.43,
+          "shaping_bonus": 0.0,
+          "reward": 40.43,
+          "shadow_before": 1.0,
+          "shadow_after": 1.0,
+          "mode": "track",
+          "measured_dni": 413.2
+        },
+        {
+          "step": 8,
+          "action": 3,
+          "physical_energy": 46.63,
+          "shaping_bonus": 0.0,
+          "reward": 46.63,
+          "shadow_before": 1.0,
+          "shadow_after": 1.0,
+          "mode": "track",
+          "measured_dni": 482.4
+        },
+        {
+          "step": 9,
+          "action": 3,
+          "physical_energy": 46.6,
+          "shaping_bonus": 0.0,
+          "reward": 46.6,
+          "shadow_before": 1.0,
+          "shadow_after": 1.0,
+          "mode": "track",
+          "measured_dni": 482.4
+        },
+        {
+          "step": 10,
+          "action": 3,
+          "physical_energy": 54.89,
+          "shaping_bonus": 0.0,
+          "reward": 54.89,
+          "shadow_before": 1.0,
+          "shadow_after": 1.0,
+          "mode": "track",
+          "measured_dni": 574.6
+        },
+        {
+          "step": 11,
+          "action": 3,
+          "physical_energy": 54.93,
+          "shaping_bonus": 0.0,
+          "reward": 54.93,
+          "shadow_before": 1.0,
+          "shadow_after": 1.0,
+          "mode": "track",
+          "measured_dni": 574.6
+        },
+        {
+          "step": 12,
+          "action": 3,
+          "physical_energy": 41.22,
+          "shaping_bonus": 0.0,
+          "reward": 41.22,
+          "shadow_before": 1.0,
+          "shadow_after": 1.0,
+          "mode": "track",
+          "measured_dni": 423.6
+        },
+        {
+          "step": 13,
+          "action": 3,
+          "physical_energy": 41.28,
+          "shaping_bonus": 0.0,
+          "reward": 41.28,
+          "shadow_before": 1.0,
+          "shadow_after": 1.0,
+          "mode": "track",
+          "measured_dni": 423.6
+        },
+        {
+          "step": 14,
+          "action": 3,
+          "physical_energy": 22.11,
+          "shaping_bonus": 0.0,
+          "reward": 22.11,
+          "shadow_before": 1.0,
+          "shadow_after": 1.0,
+          "mode": "track",
+          "measured_dni": 221.4
+        },
+        {
+          "step": 15,
+          "action": 0,
+          "physical_energy": 21.37,
+          "shaping_bonus": 5.0,
+          "reward": 26.37,
+          "shadow_before": 0.475,
+          "shadow_after": 1.0,
+          "mode": "track",
+          "measured_dni": 221.4
+        },
+        {
+          "step": 16,
+          "action": 0,
+          "physical_energy": 8.1,
+          "shaping_bonus": 5.0,
+          "reward": 13.1,
+          "shadow_before": 0.475,
+          "shadow_after": 1.0,
+          "mode": "track",
+          "measured_dni": 82.7
+        },
+        {
+          "step": 17,
+          "action": 0,
+          "physical_energy": 8.0,
+          "shaping_bonus": 5.0,
+          "reward": 13.0,
+          "shadow_before": 0.475,
+          "shadow_after": 1.0,
+          "mode": "track",
+          "measured_dni": 82.7
+        },
+        {
+          "step": 18,
+          "action": 12,
+          "physical_energy": 0.0,
+          "shaping_bonus": 3.0,
+          "reward": 3.0,
+          "shadow_before": 0.475,
+          "shadow_after": 0.475,
+          "mode": "diffuse",
+          "measured_dni": 0
+        },
+        {
+          "step": 19,
+          "action": 8,
+          "physical_energy": 0.0,
+          "shaping_bonus": 0.0,
+          "reward": 0.0,
+          "shadow_before": 0.2631,
+          "shadow_after": 0.1526,
+          "mode": "track",
+          "measured_dni": 0
+        }
+      ]
+    },
+    {
+      "city": "tokyo",
+      "date": "2020-01-26 00:00:00",
+      "trace": [
+        {
+          "step": 0,
+          "action": 8,
+          "physical_energy": 0.0,
+          "shaping_bonus": 0.0,
+          "reward": 0.0,
+          "shadow_before": 0.0083,
+          "shadow_after": 0.0024,
+          "mode": "track",
+          "measured_dni": 0
+        },
+        {
+          "step": 1,
+          "action": 8,
+          "physical_energy": 0.03,
+          "shaping_bonus": 0.0,
+          "reward": 0.03,
+          "shadow_before": 0.1283,
+          "shadow_after": 0.0311,
+          "mode": "track",
+          "measured_dni": 8.5
+        },
+        {
+          "step": 2,
+          "action": 12,
+          "physical_energy": 5.64,
+          "shaping_bonus": 3.0,
+          "reward": 8.64,
+          "shadow_before": 0.451,
+          "shadow_after": 0.451,
+          "mode": "diffuse",
+          "measured_dni": 8.5
+        },
+        {
+          "step": 3,
+          "action": 12,
+          "physical_energy": 5.64,
+          "shaping_bonus": 3.0,
+          "reward": 8.64,
+          "shadow_before": 0.451,
+          "shadow_after": 0.451,
+          "mode": "diffuse",
+          "measured_dni": 8.5
+        },
+        {
+          "step": 4,
+          "action": 0,
+          "physical_energy": 0.84,
+          "shaping_bonus": 10.0,
+          "reward": 10.84,
+          "shadow_before": 0.1619,
+          "shadow_after": 1.0,
+          "mode": "track",
+          "measured_dni": 8.5
+        },
+        {
+          "step": 5,
+          "action": 0,
+          "physical_energy": 0.84,
+          "shaping_bonus": 10.0,
+          "reward": 10.84,
+          "shadow_before": 0.1619,
+          "shadow_after": 1.0,
+          "mode": "track",
+          "measured_dni": 8.5
+        },
+        {
+          "step": 6,
+          "action": 12,
+          "physical_energy": 5.64,
+          "shaping_bonus": 3.0,
+          "reward": 8.64,
+          "shadow_before": 0.359,
+          "shadow_after": 0.359,
+          "mode": "diffuse",
+          "measured_dni": 8.5
+        },
+        {
+          "step": 7,
+          "action": 0,
+          "physical_energy": 0.84,
+          "shaping_bonus": 5.0,
+          "reward": 5.84,
+          "shadow_before": 0.359,
+          "shadow_after": 1.0,
+          "mode": "track",
+          "measured_dni": 8.5
+        },
+        {
+          "step": 8,
+          "action": 0,
+          "physical_energy": 0.84,
+          "shaping_bonus": 5.0,
+          "reward": 5.84,
+          "shadow_before": 0.359,
+          "shadow_after": 1.0,
+          "mode": "track",
+          "measured_dni": 8.5
+        },
+        {
+          "step": 9,
+          "action": 0,
+          "physical_energy": 0.84,
+          "shaping_bonus": 10.0,
+          "reward": 10.84,
+          "shadow_before": 0.1095,
+          "shadow_after": 1.0,
+          "mode": "track",
+          "measured_dni": 8.5
+        },
+        {
+          "step": 10,
+          "action": 0,
+          "physical_energy": 0.84,
+          "shaping_bonus": 10.0,
+          "reward": 10.84,
+          "shadow_before": 0.1095,
+          "shadow_after": 1.0,
+          "mode": "track",
+          "measured_dni": 8.5
+        },
+        {
+          "step": 11,
+          "action": 0,
+          "physical_energy": 0.84,
+          "shaping_bonus": 5.0,
+          "reward": 5.84,
+          "shadow_before": 0.305,
+          "shadow_after": 1.0,
+          "mode": "track",
+          "measured_dni": 8.5
+        },
+        {
+          "step": 12,
+          "action": 0,
+          "physical_energy": 0.84,
+          "shaping_bonus": 10.0,
+          "reward": 10.84,
+          "shadow_before": 0.1049,
+          "shadow_after": 1.0,
+          "mode": "track",
+          "measured_dni": 8.5
+        },
+        {
+          "step": 13,
+          "action": 0,
+          "physical_energy": 0.84,
+          "shaping_bonus": 10.0,
+          "reward": 10.84,
+          "shadow_before": 0.1049,
+          "shadow_after": 1.0,
+          "mode": "track",
+          "measured_dni": 8.5
+        },
+        {
+          "step": 14,
+          "action": 0,
+          "physical_energy": 0.26,
+          "shaping_bonus": 5.0,
+          "reward": 5.26,
+          "shadow_before": 0.1049,
+          "shadow_after": 0.305,
+          "mode": "track",
+          "measured_dni": 8.5
+        },
+        {
+          "step": 15,
+          "action": 0,
+          "physical_energy": 0.26,
+          "shaping_bonus": 5.0,
+          "reward": 5.26,
+          "shadow_before": 0.1049,
+          "shadow_after": 0.305,
+          "mode": "track",
+          "measured_dni": 8.5
+        },
+        {
+          "step": 16,
+          "action": 12,
+          "physical_energy": 0.0,
+          "shaping_bonus": 3.0,
+          "reward": 3.0,
+          "shadow_before": 0.344,
+          "shadow_after": 0.344,
+          "mode": "diffuse",
+          "measured_dni": 0
+        },
+        {
+          "step": 17,
+          "action": 12,
+          "physical_energy": 0.0,
+          "shaping_bonus": 3.0,
+          "reward": 3.0,
+          "shadow_before": 0.128,
+          "shadow_after": 0.128,
+          "mode": "diffuse",
+          "measured_dni": 0
+        },
+        {
+          "step": 18,
+          "action": 12,
+          "physical_energy": 0.0,
+          "shaping_bonus": 3.0,
+          "reward": 3.0,
+          "shadow_before": 0.128,
+          "shadow_after": 0.128,
+          "mode": "diffuse",
+          "measured_dni": 0
+        },
+        {
+          "step": 19,
+          "action": 8,
+          "physical_energy": 0.0,
+          "shaping_bonus": 5.0,
+          "reward": 5.0,
+          "shadow_before": 0.128,
+          "shadow_after": 0.372,
+          "mode": "track",
+          "measured_dni": 0
+        }
+      ]
+    },
+    {
+      "city": "dubai",
+      "date": "2020-03-04 00:00:00",
+      "trace": [
+        {
+          "step": 0,
+          "action": 3,
+          "physical_energy": 13.21,
+          "shaping_bonus": 0.0,
+          "reward": 13.21,
+          "shadow_before": 1.0,
+          "shadow_after": 1.0,
+          "mode": "track",
+          "measured_dni": 168.9
+        },
+        {
+          "step": 1,
+          "action": 3,
+          "physical_energy": 31.25,
+          "shaping_bonus": 0.0,
+          "reward": 31.25,
+          "shadow_before": 1.0,
+          "shadow_after": 1.0,
+          "mode": "track",
+          "measured_dni": 362.1
+        },
+        {
+          "step": 2,
+          "action": 3,
+          "physical_energy": 31.68,
+          "shaping_bonus": 0.0,
+          "reward": 31.68,
+          "shadow_before": 1.0,
+          "shadow_after": 1.0,
+          "mode": "track",
+          "measured_dni": 362.1
+        },
+        {
+          "step": 3,
+          "action": 3,
+          "physical_energy": 43.68,
+          "shaping_bonus": 0.0,
+          "reward": 43.68,
+          "shadow_before": 1.0,
+          "shadow_after": 1.0,
+          "mode": "track",
+          "measured_dni": 510.7
+        },
+        {
+          "step": 4,
+          "action": 3,
+          "physical_energy": 43.4,
+          "shaping_bonus": 0.0,
+          "reward": 43.4,
+          "shadow_before": 1.0,
+          "shadow_after": 1.0,
+          "mode": "track",
+          "measured_dni": 510.7
+        },
+        {
+          "step": 5,
+          "action": 3,
+          "physical_energy": 48.63,
+          "shaping_bonus": 0.0,
+          "reward": 48.63,
+          "shadow_before": 1.0,
+          "shadow_after": 1.0,
+          "mode": "track",
+          "measured_dni": 581.0
+        },
+        {
+          "step": 6,
+          "action": 3,
+          "physical_energy": 48.36,
+          "shaping_bonus": 0.0,
+          "reward": 48.36,
+          "shadow_before": 1.0,
+          "shadow_after": 1.0,
+          "mode": "track",
+          "measured_dni": 581.0
+        },
+        {
+          "step": 7,
+          "action": 3,
+          "physical_energy": 56.49,
+          "shaping_bonus": 0.0,
+          "reward": 56.49,
+          "shadow_before": 1.0,
+          "shadow_after": 1.0,
+          "mode": "track",
+          "measured_dni": 690.8
+        },
+        {
+          "step": 8,
+          "action": 3,
+          "physical_energy": 56.3,
+          "shaping_bonus": 0.0,
+          "reward": 56.3,
+          "shadow_before": 1.0,
+          "shadow_after": 1.0,
+          "mode": "track",
+          "measured_dni": 690.8
+        },
+        {
+          "step": 9,
+          "action": 3,
+          "physical_energy": 49.77,
+          "shaping_bonus": 0.0,
+          "reward": 49.77,
+          "shadow_before": 1.0,
+          "shadow_after": 1.0,
+          "mode": "track",
+          "measured_dni": 603.7
+        },
+        {
+          "step": 10,
+          "action": 3,
+          "physical_energy": 49.7,
+          "shaping_bonus": 0.0,
+          "reward": 49.7,
+          "shadow_before": 1.0,
+          "shadow_after": 1.0,
+          "mode": "track",
+          "measured_dni": 603.7
+        },
+        {
+          "step": 11,
+          "action": 3,
+          "physical_energy": 61.72,
+          "shaping_bonus": 0.0,
+          "reward": 61.72,
+          "shadow_before": 1.0,
+          "shadow_after": 1.0,
+          "mode": "track",
+          "measured_dni": 765.0
+        },
+        {
+          "step": 12,
+          "action": 3,
+          "physical_energy": 61.75,
+          "shaping_bonus": 0.0,
+          "reward": 61.75,
+          "shadow_before": 1.0,
+          "shadow_after": 1.0,
+          "mode": "track",
+          "measured_dni": 765.0
+        },
+        {
+          "step": 13,
+          "action": 3,
+          "physical_energy": 52.05,
+          "shaping_bonus": 0.0,
+          "reward": 52.05,
+          "shadow_before": 1.0,
+          "shadow_after": 1.0,
+          "mode": "track",
+          "measured_dni": 630.3
+        },
+        {
+          "step": 14,
+          "action": 3,
+          "physical_energy": 52.17,
+          "shaping_bonus": 0.0,
+          "reward": 52.17,
+          "shadow_before": 1.0,
+          "shadow_after": 1.0,
+          "mode": "track",
+          "measured_dni": 630.3
+        },
+        {
+          "step": 15,
+          "action": 3,
+          "physical_energy": 52.42,
+          "shaping_bonus": 0.0,
+          "reward": 52.42,
+          "shadow_before": 1.0,
+          "shadow_after": 1.0,
+          "mode": "track",
+          "measured_dni": 630.3
+        },
+        {
+          "step": 16,
+          "action": 3,
+          "physical_energy": 52.64,
+          "shaping_bonus": 0.0,
+          "reward": 52.64,
+          "shadow_before": 1.0,
+          "shadow_after": 1.0,
+          "mode": "track",
+          "measured_dni": 630.3
+        },
+        {
+          "step": 17,
+          "action": 3,
+          "physical_energy": 53.0,
+          "shaping_bonus": 0.0,
+          "reward": 53.0,
+          "shadow_before": 1.0,
+          "shadow_after": 1.0,
+          "mode": "track",
+          "measured_dni": 630.3
+        },
+        {
+          "step": 18,
+          "action": 3,
+          "physical_energy": 53.33,
+          "shaping_bonus": 0.0,
+          "reward": 53.33,
+          "shadow_before": 1.0,
+          "shadow_after": 1.0,
+          "mode": "track",
+          "measured_dni": 630.3
+        },
+        {
+          "step": 19,
+          "action": 3,
+          "physical_energy": 53.73,
+          "shaping_bonus": 0.0,
+          "reward": 53.73,
+          "shadow_before": 1.0,
+          "shadow_after": 1.0,
+          "mode": "track",
+          "measured_dni": 630.3
+        },
+        {
+          "step": 20,
+          "action": 0,
+          "physical_energy": 52.06,
+          "shaping_bonus": 5.0,
+          "reward": 57.06,
+          "shadow_before": 0.491,
+          "shadow_after": 1.0,
+          "mode": "track",
+          "measured_dni": 630.3
+        },
+        {
+          "step": 21,
+          "action": 0,
+          "physical_energy": 51.48,
+          "shaping_bonus": 5.0,
+          "reward": 56.48,
+          "shadow_before": 0.491,
+          "shadow_after": 1.0,
+          "mode": "track",
+          "measured_dni": 630.3
+        },
+        {
+          "step": 22,
+          "action": 0,
+          "physical_energy": 22.29,
+          "shaping_bonus": 0.0,
+          "reward": 22.29,
+          "shadow_before": 0.491,
+          "shadow_after": 0.491,
+          "mode": "track",
+          "measured_dni": 630.3
+        }
+      ]
+    },
+    {
+      "city": "sydney",
+      "date": "2020-03-02 00:00:00",
+      "trace": [
+        {
+          "step": 0,
+          "action": 0,
+          "physical_energy": 0.24,
+          "shaping_bonus": 0.0,
+          "reward": 0.24,
+          "shadow_before": 0.008,
+          "shadow_after": 0.008,
+          "mode": "track",
+          "measured_dni": 388.8
+        },
+        {
+          "step": 1,
+          "action": 0,
+          "physical_energy": 1.75,
+          "shaping_bonus": 0.0,
+          "reward": 1.75,
+          "shadow_before": 0.0048,
+          "shadow_after": 0.0325,
+          "mode": "track",
+          "measured_dni": 644.5
+        },
+        {
+          "step": 2,
+          "action": 0,
+          "physical_energy": 21.81,
+          "shaping_bonus": 5.0,
+          "reward": 26.81,
+          "shadow_before": 0.0921,
+          "shadow_after": 0.395,
+          "mode": "track",
+          "measured_dni": 644.5
+        },
+        {
+          "step": 3,
+          "action": 0,
+          "physical_energy": 58.66,
+          "shaping_bonus": 10.0,
+          "reward": 68.66,
+          "shadow_before": 0.1781,
+          "shadow_after": 1.0,
+          "mode": "track",
+          "measured_dni": 678.9
+        },
+        {
+          "step": 4,
+          "action": 3,
+          "physical_energy": 23.86,
+          "shaping_bonus": 0.0,
+          "reward": 23.86,
+          "shadow_before": 0.395,
+          "shadow_after": 0.395,
+          "mode": "track",
+          "measured_dni": 678.9
+        },
+        {
+          "step": 5,
+          "action": 3,
+          "physical_energy": 60.15,
+          "shaping_bonus": 0.0,
+          "reward": 60.15,
+          "shadow_before": 1.0,
+          "shadow_after": 1.0,
+          "mode": "track",
+          "measured_dni": 678.9
+        },
+        {
+          "step": 6,
+          "action": 3,
+          "physical_energy": 59.79,
+          "shaping_bonus": 0.0,
+          "reward": 59.79,
+          "shadow_before": 1.0,
+          "shadow_after": 1.0,
+          "mode": "track",
+          "measured_dni": 678.9
+        },
+        {
+          "step": 7,
+          "action": 3,
+          "physical_energy": 59.25,
+          "shaping_bonus": 0.0,
+          "reward": 59.25,
+          "shadow_before": 1.0,
+          "shadow_after": 1.0,
+          "mode": "track",
+          "measured_dni": 678.9
+        },
+        {
+          "step": 8,
+          "action": 3,
+          "physical_energy": 59.01,
+          "shaping_bonus": 0.0,
+          "reward": 59.01,
+          "shadow_before": 1.0,
+          "shadow_after": 1.0,
+          "mode": "track",
+          "measured_dni": 678.9
+        },
+        {
+          "step": 9,
+          "action": 3,
+          "physical_energy": 59.29,
+          "shaping_bonus": 0.0,
+          "reward": 59.29,
+          "shadow_before": 1.0,
+          "shadow_after": 1.0,
+          "mode": "track",
+          "measured_dni": 678.9
+        },
+        {
+          "step": 10,
+          "action": 3,
+          "physical_energy": 59.17,
+          "shaping_bonus": 0.0,
+          "reward": 59.17,
+          "shadow_before": 1.0,
+          "shadow_after": 1.0,
+          "mode": "track",
+          "measured_dni": 678.9
+        },
+        {
+          "step": 11,
+          "action": 3,
+          "physical_energy": 59.16,
+          "shaping_bonus": 0.0,
+          "reward": 59.16,
+          "shadow_before": 1.0,
+          "shadow_after": 1.0,
+          "mode": "track",
+          "measured_dni": 678.9
+        },
+        {
+          "step": 12,
+          "action": 3,
+          "physical_energy": 59.13,
+          "shaping_bonus": 0.0,
+          "reward": 59.13,
+          "shadow_before": 1.0,
+          "shadow_after": 1.0,
+          "mode": "track",
+          "measured_dni": 678.9
+        },
+        {
+          "step": 13,
+          "action": 3,
+          "physical_energy": 59.66,
+          "shaping_bonus": 0.0,
+          "reward": 59.66,
+          "shadow_before": 1.0,
+          "shadow_after": 1.0,
+          "mode": "track",
+          "measured_dni": 678.9
+        },
+        {
+          "step": 14,
+          "action": 3,
+          "physical_energy": 59.71,
+          "shaping_bonus": 0.0,
+          "reward": 59.71,
+          "shadow_before": 1.0,
+          "shadow_after": 1.0,
+          "mode": "track",
+          "measured_dni": 678.9
+        },
+        {
+          "step": 15,
+          "action": 3,
+          "physical_energy": 60.53,
+          "shaping_bonus": 0.0,
+          "reward": 60.53,
+          "shadow_before": 1.0,
+          "shadow_after": 1.0,
+          "mode": "track",
+          "measured_dni": 678.9
+        },
+        {
+          "step": 16,
+          "action": 12,
+          "physical_energy": 0.0,
+          "shaping_bonus": 3.0,
+          "reward": 3.0,
+          "shadow_before": 1.0,
+          "shadow_after": 1.0,
+          "mode": "diffuse",
+          "measured_dni": 0
+        },
+        {
+          "step": 17,
+          "action": 12,
+          "physical_energy": 0.0,
+          "shaping_bonus": 3.0,
+          "reward": 3.0,
+          "shadow_before": 1.0,
+          "shadow_after": 1.0,
+          "mode": "diffuse",
+          "measured_dni": 0
+        },
+        {
+          "step": 18,
+          "action": 12,
+          "physical_energy": 0.0,
+          "shaping_bonus": 3.0,
+          "reward": 3.0,
+          "shadow_before": 1.0,
+          "shadow_after": 1.0,
+          "mode": "diffuse",
+          "measured_dni": 0
+        },
+        {
+          "step": 19,
+          "action": 12,
+          "physical_energy": 0.0,
+          "shaping_bonus": 3.0,
+          "reward": 3.0,
+          "shadow_before": 1.0,
+          "shadow_after": 1.0,
+          "mode": "diffuse",
+          "measured_dni": 0
+        },
+        {
+          "step": 20,
+          "action": 0,
+          "physical_energy": 0.0,
+          "shaping_bonus": 10.0,
+          "reward": 10.0,
+          "shadow_before": 0.144,
+          "shadow_after": 1.0,
+          "mode": "track",
+          "measured_dni": 0
+        },
+        {
+          "step": 21,
+          "action": 0,
+          "physical_energy": 0.0,
+          "shaping_bonus": 5.0,
+          "reward": 5.0,
+          "shadow_before": 0.385,
+          "shadow_after": 1.0,
+          "mode": "track",
+          "measured_dni": 0
+        },
+        {
+          "step": 22,
+          "action": 0,
+          "physical_energy": 0.0,
+          "shaping_bonus": 0.0,
+          "reward": 0.0,
+          "shadow_before": 0.385,
+          "shadow_after": 0.385,
+          "mode": "track",
+          "measured_dni": 0
+        },
+        {
+          "step": 23,
+          "action": 12,
+          "physical_energy": 0.0,
+          "shaping_bonus": 3.0,
+          "reward": 3.0,
+          "shadow_before": 1.0,
+          "shadow_after": 1.0,
+          "mode": "diffuse",
+          "measured_dni": 0
+        },
+        {
+          "step": 24,
+          "action": 12,
+          "physical_energy": 0.0,
+          "shaping_bonus": 3.0,
+          "reward": 3.0,
+          "shadow_before": 0.61,
+          "shadow_after": 0.61,
+          "mode": "diffuse",
+          "measured_dni": 0
+        }
+      ]
+    }
+  ],
+  "action_by_hour": {
+    "6": {
+      "3": 11,
+      "12": 5,
+      "8": 5,
+      "0": 8,
+      "1": 1
+    },
+    "7": {
+      "3": 13,
+      "12": 5,
+      "10": 1,
+      "0": 8,
+      "8": 3
+    },
+    "8": {
+      "3": 13,
+      "12": 8,
+      "10": 1,
+      "2": 1,
+      "0": 7
+    },
+    "9": {
+      "3": 11,
+      "12": 8,
+      "10": 1,
+      "2": 1,
+      "0": 7,
+      "8": 2
+    },
+    "10": {
+      "3": 13,
+      "12": 6,
+      "10": 1,
+      "2": 2,
+      "0": 6,
+      "8": 2
+    },
+    "11": {
+      "3": 14,
+      "12": 7,
+      "10": 1,
+      "2": 3,
+      "0": 5
+    },
+    "12": {
+      "3": 14,
+      "12": 10,
+      "10": 1,
+      "0": 4,
+      "2": 1
+    },
+    "13": {
+      "3": 18,
+      "12": 8,
+      "10": 1,
+      "0": 2,
+      "2": 1
+    },
+    "14": {
+      "3": 17,
+      "12": 8,
+      "0": 3,
+      "2": 1,
+      "8": 1
+    },
+    "15": {
+      "3": 15,
+      "12": 9,
+      "0": 4,
+      "2": 2
+    },
+    "16": {
+      "3": 13,
+      "12": 10,
+      "0": 4,
+      "2": 2,
+      "8": 1
+    },
+    "17": {
+      "3": 14,
+      "12": 11,
+      "0": 3,
+      "2": 1,
+      "8": 1
+    },
+    "18": {
+      "3": 15,
+      "12": 10,
+      "0": 4,
+      "2": 1
+    },
+    "19": {
+      "3": 81,
+      "12": 87,
+      "0": 65,
+      "8": 26,
+      "2": 5,
+      "4": 3
+    }
+  }
+}
